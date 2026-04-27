@@ -1,0 +1,17 @@
+[project]
+name = "fsc-api-gateway"
+version = "0.1.0"
+description = "Reverse proxy entrypoint for FSC user, vehicle, and notification services"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.116.1",
+    "httpx>=0.28.0",
+    "PyJWT>=2.10.1",
+    "pydantic-settings>=2.10.1",
+    "python-dotenv>=1.0.1",
+    "uvicorn[standard]>=0.35.0",
+    "websockets>=12.0",
+    "pytest>=8.3.4",
+    "boto3>=1.42.96",
+]
