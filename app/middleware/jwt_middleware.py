@@ -23,6 +23,8 @@ def _default_exempt_exact() -> frozenset[str]:
             "/api/u1/auth/verify-otp",
             "/api/u1/auth/refresh",
             "/api/u1/auth/is_user_registered",
+            "/api/u1/auth/forgot-password",
+            "/api/u1/auth/reset-password",
         }
     )
 
